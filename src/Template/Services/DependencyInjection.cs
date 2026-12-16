@@ -12,7 +12,7 @@ namespace Template.Services
             //services.AddSingleton<IRabbitConfigurationProvider, RabbitConfigurationProvider>();
 
             services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(Assembly.GetExecutingAssembly()));
-            services.AddAutoMapper(Assembly.GetExecutingAssembly());
+            services.AddAutoMapper(_ => { }, Assembly.GetExecutingAssembly());
 
             // Todos los repositorys
 

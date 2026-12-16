@@ -1,0 +1,391 @@
+{
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-12-11T21:13:22.0096339Z",
+  "analysisEndTime": "2026-12-11T21:13:22.7907781Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 4,
+      "issues": 4,
+      "incidents": 8,
+      "effort": 8
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 7,
+        "Optional": 1,
+        "Potential": 0,
+        "Information": 0
+      },
+      "category": {
+        "Project": 4,
+        "NuGet": 2,
+        "Api": 2
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "src\\Template\\Api\\Api.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "Api",
+        "projectKind": "AspNetCore",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 6,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 186,
+        "linesOfCode": 164,
+        "totalApiScanned": 218,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "95abff2b-c488-400d-b49f-8b090040ccab",
+          "ruleId": "NuGet.0001",
+          "projectPath": "src\\Template\\Api\\Api.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets, 1.21.0\n\nRecomendaci\u00F3n:\n\nNo se encontr\u00F3 ninguna versi\u00F3n compatible",
+              "protected": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets, 1.21.0\n\nRecomendaci\u00F3n:\n\nNo se encontr\u00F3 ninguna versi\u00F3n compatible"
+            },
+            "kind": "File",
+            "path": "src\\Template\\Api\\Api.csproj",
+            "snippet": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets, 1.21.0\n\nRecomendaci\u00F3n:\n\nNo se encontr\u00F3 ninguna versi\u00F3n compatible",
+            "protectedSnippet": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets, 1.21.0\n\nRecomendaci\u00F3n:\n\nNo se encontr\u00F3 ninguna versi\u00F3n compatible",
+            "label": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets 1.21.0",
+            "properties": {
+              "PackageId": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets",
+              "PackageVersion": "1.21.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "95de21e3-8868-464f-b945-e024c23189df",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\Template\\Api\\Api.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+              "protected": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0"
+            },
+            "kind": "File",
+            "path": "src\\Template\\Api\\Api.csproj",
+            "snippet": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+            "protectedSnippet": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "src\\Template\\Command\\Command.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "Command",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 7,
+        "numberOfCodeFiles": 7,
+        "linesTotal": 288,
+        "linesOfCode": 288,
+        "totalApiScanned": 310,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "2e0d7b02-ee22-49d3-948c-8c849e5e86ce",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\Template\\Command\\Command.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+              "protected": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0"
+            },
+            "kind": "File",
+            "path": "src\\Template\\Command\\Command.csproj",
+            "snippet": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+            "protectedSnippet": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "src\\Template\\Domain\\Domain.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "Domain",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 1,
+        "numberOfCodeFiles": 1,
+        "linesTotal": 17,
+        "linesOfCode": 17,
+        "totalApiScanned": 35,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "dd65bff1-9ccb-4808-9bf7-15856462dd4e",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\Template\\Domain\\Domain.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+              "protected": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0"
+            },
+            "kind": "File",
+            "path": "src\\Template\\Domain\\Domain.csproj",
+            "snippet": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+            "protectedSnippet": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "src\\Template\\Services\\Services.csproj",
+      "startingProject": true,
+      "issues": 3,
+      "storyPoints": 4,
+      "properties": {
+        "appName": "Services",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 4,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 75,
+        "linesOfCode": 75,
+        "totalApiScanned": 102,
+        "minLinesOfCodeToChange": 2,
+        "maxLinesOfCodeToChange": 2
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "58836d6a-0309-4c7f-bebe-50b7250249d0",
+          "ruleId": "NuGet.0004",
+          "projectPath": "src\\Template\\Services\\Services.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "AutoMapper, 13.0.1\n\nRecomendaci\u00F3n:\n\nAutoMapper, 17.0.0",
+              "protected": "AutoMapper, 13.0.1\n\nRecomendaci\u00F3n:\n\nAutoMapper, 17.0.0"
+            },
+            "kind": "File",
+            "path": "src\\Template\\Services\\Services.csproj",
+            "snippet": "AutoMapper, 13.0.1\n\nRecomendaci\u00F3n:\n\nAutoMapper, 17.0.0",
+            "protectedSnippet": "AutoMapper, 13.0.1\n\nRecomendaci\u00F3n:\n\nAutoMapper, 17.0.0",
+            "label": "AutoMapper 13.0.1",
+            "properties": {
+              "PackageId": "AutoMapper",
+              "PackageVersion": "13.0.1",
+              "PackageNewVersion": "17.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "524af7be-e002-4fd5-9382-b912080760e4",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\Template\\Services\\Services.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+              "protected": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0"
+            },
+            "kind": "File",
+            "path": "src\\Template\\Services\\Services.csproj",
+            "snippet": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+            "protectedSnippet": "Marco de destino actual: net8.0\nMarco de destino recomendado: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "9e657090-e0c0-4106-b18a-488453065cd7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\Template\\Services\\Services.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "services.AddAutoMapper(Assembly.GetExecutingAssembly());",
+              "protected": "T:Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions"
+            },
+            "kind": "File",
+            "path": "src\\Template\\Services\\DependencyInjection.cs",
+            "snippet": "services.AddAutoMapper(Assembly.GetExecutingAssembly());",
+            "protectedSnippet": "T:Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions",
+            "label": "T:Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions",
+            "properties": {
+              "CharCount": "738"
+            },
+            "line": 14,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "51e6ad2c-b2e1-417d-a2ba-90e17b39ca2e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\Template\\Services\\Services.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "services.AddMediatR(cfg =\u003E cfg.RegisterServicesFromAssembly(Assembly.GetExecutingAssembly()));",
+              "protected": "T:Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions"
+            },
+            "kind": "File",
+            "path": "src\\Template\\Services\\DependencyInjection.cs",
+            "snippet": "services.AddMediatR(cfg =\u003E cfg.RegisterServicesFromAssembly(Assembly.GetExecutingAssembly()));",
+            "protectedSnippet": "T:Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions",
+            "label": "T:Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions",
+            "properties": {
+              "CharCount": "738"
+            },
+            "line": 13,
+            "column": 12
+          }
+        }
+      ],
+      "features": []
+    }
+  ],
+  "rules": {
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "El marco de destino del proyecto deben cambiarse al nuevo marco de destino que seleccion\u00F3 para esta actualizaci\u00F3n.\n\nDurante la actualizaci\u00F3n, el marco de destino se ajustar\u00E1 a la plataforma correspondiente cuando proceda. En algunos casos, el proyecto dar\u00EDa como resultado varios marcos de destino despu\u00E9s de la actualizaci\u00F3n si usara caracter\u00EDsticas que ahora tienen sus propias plataformas en marcos de .NET modernos (windows, iOS, Android, etc.).",
+      "label": "Es necesario cambiar el marco de destino del proyecto",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Informaci\u00F3n general sobre la portabilidad de .NET Framework a .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": "SDK de proyecto .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0004": {
+      "id": "NuGet.0004",
+      "isFeature": false,
+      "description": "El paquete NuGet contiene vulnerabilidades de seguridad.\n\nEl paquete debe actualizarse a una versi\u00F3n m\u00E1s reciente que solucione vulnerabilidades de seguridad conocidas.",
+      "label": "El paquete NuGet contiene una vulnerabilidad de seguridad.",
+      "severity": "Optional",
+      "effort": 1
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "La API es binariamente incompatible con la versi\u00F3n de .NET seleccionada: afecta a los archivos binarios existentes y suele requerir recompilaci\u00F3n, porque la API ha cambiado de forma que impide que los binarios antiguos se carguen o ejecuten.",
+      "label": "Binario incompatible para la versi\u00F3n de .NET seleccionada",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Cambios importantes en .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0001": {
+      "id": "NuGet.0001",
+      "isFeature": false,
+      "description": "El paquete NuGet no es compatible con la plataforma de destino seleccionada.\n\nEl paquete debe actualizarse a una versi\u00F3n compatible con la plataforma de destino del proyecto seleccionada. Si no hay nuevas versiones de paquete que admitan la nueva plataforma de destino, es necesario usar un paquete diferente y todo el c\u00F3digo debe actualizarse a la nueva API.",
+      "label": "El paquete NuGet no es compatible",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262529",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}

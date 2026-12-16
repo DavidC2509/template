@@ -1,17 +1,26 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
 	<TreatWarningsAsErrors>true</TreatWarningsAsErrors>
-	  <AssemblyName>Template.$(MSBuildProjectName)</AssemblyName>
-	  <RootNamespace>Template.$(MSBuildProjectName.Replace(" ", "_"))</RootNamespace>
-  </PropertyGroup>
+		<AssemblyName>Template.$(MSBuildProjectName)</AssemblyName>
+		<RootNamespace>Template.$(MSBuildProjectName.Replace(" ", "_"))</RootNamespace>
+	</PropertyGroup>
 
-  <ItemGroup>
-    <PackageReference Include="AuthPermissions.AspNetCore" Version="8.0.0" />
-	<PackageReference Include="Core.Cqrs.Domain" Version="1.0.0" />
-  </ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="AuthPermissions.AspNetCore" Version="10.0.0" />
+	<PackageReference Include="Core.Cqrs.Domain" Version="1.0.3" />
+		<PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.16" />
+		<PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="10.0.16" />
+		<PackageReference Include="Microsoft.Extensions.Identity.Core" Version="11.0.1" />
+		<PackageReference Include="MySqlConnector" Version="3.0.0" />
+		<PackageReference Include="NuGet.Packaging" Version="8.0.1" />
+		<PackageReference Include="NuGet.Protocol" Version="8.0.1" />
+		<PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" Version="3.53.3" />
+		<PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
+		<PackageReference Include="System.Security.Cryptography.Xml" Version="11.0.1" />
+	</ItemGroup>
 
 </Project>
